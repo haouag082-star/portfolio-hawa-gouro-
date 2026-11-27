@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="HG">
+  <rect width="64" height="64" rx="14" fill="#04123F"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#C9A24B" stroke-width="1.5" stroke-opacity="0.7"/>
+  <text x="32" y="41" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="26" font-weight="400" letter-spacing="-1" fill="#FFFFFF">HG</text>
+</svg>

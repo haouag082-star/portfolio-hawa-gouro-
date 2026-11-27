@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hawa Gouro — Management et gestion de programmes</title>
+  <meta name="description" content="Portfolio professionnel de Hawa Gouro, basée à Abidjan : management, gestion de programmes, coordination de projets, suivi opérationnel et budgétaire, partenariats.">
+  <meta name="theme-color" content="#04123F">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hawa Gouro — Management et gestion de programmes">
+  <meta property="og:description" content="Coordination de projets, suivi opérationnel et budgétaire, partenariats : management et gestion de programmes.">
+  <meta property="og:image" content="Assets/profile/hawa-portrait.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Multilingue -->
+  <link rel="alternate" hreflang="fr" href="?lang=fr">
+  <link rel="alternate" hreflang="en" href="?lang=en">
+  <link rel="alternate" hreflang="x-default" href="./">
+
+  <!-- Favicon monogramme HG -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Typographie Inter (300/400/500) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Données structurées Person publiques -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hawa Gouro",
+    "jobTitle": "Management et gestion de programmes",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Abidjan",
+      "addressCountry": "CI"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Institut Supérieur Privé d'Administration des Entreprises de Tunis (IAE Tunis)"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/hawa-gouro-management-partenariat-gestion-projet-administration-partenariat"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/content.js" defer></script>
+  <script src="data/gallery.js" defer></script>
+  <script src="data/projects.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" id="skip-link"></a>
+
+  <!-- Barre de navigation fixe blanche -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand" id="nav-brand"></a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list" id="nav-list"></ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" id="lang-switch-group">
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="true">FR</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#contact" class="btn btn-navy nav-contact-btn" id="nav-contact-btn"></a>
+        <button type="button" class="burger-btn" id="burger-btn" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="burger-line" aria-hidden="true"></span>
+          <span class="burger-line" aria-hidden="true"></span>
+          <span class="burger-line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile plein écran (< 900 px) -->
+  <div class="mobile-menu" id="mobile-menu" hidden aria-modal="true" role="dialog">
+    <div class="mobile-menu-inner">
+      <div class="mobile-menu-top">
+        <span class="brand" id="mobile-brand"></span>
+        <button type="button" class="mobile-close-btn" id="mobile-close-btn">×</button>
+      </div>
+      <nav aria-label="Menu mobile">
+        <ul class="mobile-nav-list" id="mobile-nav-list"></ul>
+      </nav>
+      <div class="mobile-menu-footer">
+        <div class="lang-switch" role="group" id="mobile-lang-switch">
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="true">FR</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#contact" class="btn btn-navy mobile-contact-btn" id="mobile-contact-btn"></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. ACCUEIL (Navy, plein écran) -->
+    <section id="accueil" class="section section-navy hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title" id="hero-title"></h1>
+          <p class="hero-subtitle" id="hero-subtitle"></p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <div class="hero-actions" id="hero-actions">
+            <a href="#realisations" class="btn btn-white" id="hero-primary-cta"></a>
+            <a href="#contact" class="btn btn-gold-outline" id="hero-secondary-cta"></a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="hero-portrait-wrap" id="hero-portrait-wrap">
+            <div class="hero-portrait-border" aria-hidden="true"></div>
+            <div class="hero-portrait-frame" id="hero-portrait-frame">
+              <img id="hero-portrait-img" class="hero-portrait-img" src="" alt="" width="960" height="1280" decoding="async" fetchpriority="high">
+              <div class="hero-portrait-veil" aria-hidden="true"></div>
+              <div class="portrait-fallback" id="hero-portrait-fallback" hidden aria-hidden="true">HG</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. À PROPOS (Blanc) -->
+    <section id="apropos" class="section section-light about-section">
+      <div class="container">
+        <p class="section-label" id="about-label"></p>
+        <h2 class="section-title" id="about-title"></h2>
+        <div class="about-grid">
+          <p class="about-paragraph" id="about-paragraph"></p>
+          <div class="about-meta">
+            <div class="about-block">
+              <h3 class="about-block-heading" id="about-education-heading"></h3>
+              <p class="about-block-text" id="about-education"></p>
+            </div>
+            <div class="about-block">
+              <h3 class="about-block-heading" id="about-languages-heading"></h3>
+              <ul class="about-languages" id="about-languages"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="giant-word-wrap" aria-hidden="true">
+        <span class="giant-word" id="about-giant-word"></span>
+      </div>
+    </section>
+
+    <!-- 3. COMPÉTENCES (Navy) -->
+    <section id="competences" class="section section-navy skills-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label" id="skills-label"></p>
+          <h2 class="section-title" id="skills-title"></h2>
+        </div>
+        <div class="accordion-list" id="skills-list"></div>
+        <div class="tools-row" id="skills-tools-row">
+          <span class="tools-label" id="skills-tools-label"></span>
+          <span class="tools-value" id="skills-tools-value"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EXPÉRIENCES PROFESSIONNELLES (Blanc) -->
+    <section id="experiences" class="section section-light experiences-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label" id="experiences-label"></p>
+          <h2 class="section-title" id="experiences-title"></h2>
+        </div>
+        <div class="experiences-list" id="experiences-list"></div>
+      </div>
+    </section>
+
+    <!-- 5. RÉALISATIONS PROFESSIONNELLES (Navy, masquée automatiquement si 0 item affichable) -->
+    <section id="realisations" class="section section-navy realizations-section" hidden>
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label" id="realizations-label"></p>
+          <h2 class="section-title" id="realizations-title"></h2>
+        </div>
+        <div class="filter-pills" id="gallery-filters" role="group"></div>
+        <div class="gallery-masonry" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. PROJETS ET FORMATIONS (Blanc) -->
+    <section id="projets" class="section section-light projects-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label" id="projects-label"></p>
+          <h2 class="section-title" id="projects-title"></h2>
+          <p class="section-subtitle" id="projects-subtitle"></p>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS (Navy) -->
+    <section id="certifications" class="section section-navy certifications-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label" id="certifications-label"></p>
+          <h2 class="section-title" id="certifications-title"></h2>
+          <p class="section-subtitle" id="certifications-subtitle"></p>
+        </div>
+        <div class="certifications-groups" id="certifications-groups"></div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT (Blanc + carte Navy) -->
+    <section id="contact" class="section section-light contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <p class="section-label" id="contact-label"></p>
+            <h2 class="contact-heading" id="contact-heading"></h2>
+            <dl class="contact-details" id="contact-details"></dl>
+            <div class="contact-cv-wrap" id="contact-cv-wrap" hidden>
+              <a href="#" class="btn btn-white" id="contact-cv-btn" download></a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <!-- Champ honeypot anti-spam -->
+            <div class="honeypot-field" aria-hidden="true">
+              <label for="contact-website">Site web</label>
+              <input type="text" id="contact-website" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-field">
+              <label for="contact-name" id="form-name-label"></label>
+              <input type="text" id="contact-name" name="name" required autocomplete="name">
+            </div>
+
+            <div class="form-field">
+              <label for="contact-email" id="form-email-label"></label>
+              <input type="email" id="contact-email" name="email" required autocomplete="email">
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message" id="form-message-label"></label>
+              <textarea id="contact-message" name="message" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-white form-submit-btn" id="form-submit-btn"></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (Navy) -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <span class="footer-brand" id="footer-brand"></span>
+          <p class="footer-slogan" id="footer-slogan"></p>
+        </div>
+        <nav aria-label="Navigation pied de page">
+          <ul class="footer-links" id="footer-links"></ul>
+        </nav>
+        <div class="footer-social" id="footer-social"></div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright" id="footer-copyright"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Galerie accessible -->
+  <div class="modal-backdrop" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="lightbox-dialog">
+      <div class="lightbox-toolbar">
+        <span class="lightbox-category" id="lightbox-category"></span>
+        <button type="button" class="modal-close-btn" id="lightbox-close">×</button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav-btn" id="lightbox-prev">‹</button>
+        <figure class="lightbox-figure">
+          <img id="lightbox-img" src="" alt="">
+          <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+        </figure>
+        <button type="button" class="lightbox-nav-btn" id="lightbox-next">›</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modale générique accessible (Détails projet & Agrandissement badge) -->
+  <div class="modal-backdrop" id="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="detail-modal-title">
+    <div class="detail-dialog">
+      <div class="detail-header">
+        <h3 class="detail-title" id="detail-modal-title"></h3>
+        <button type="button" class="modal-close-btn" id="detail-modal-close">×</button>
+      </div>
+      <div class="detail-body" id="detail-modal-body"></div>
+    </div>
+  </div>
+</body>
+</html>
